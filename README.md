@@ -207,7 +207,7 @@ Restore is automatic on build.
 
 ## Related Examples
 
-- [Heatmap Spectrogram — Static](https://github.com/GigasoftInc/wpf-heatmap-spectrogram-wave-data-proessentials)
+- [Heatmap Spectrogram — Static](https://github.com/GigasoftInc/wpf-heatmap-2d-contour-spectrogram-frequency-proessentials)
 - [Heatmap Spectrogram — Realtime](https://github.com/GigasoftInc/wpf-heatmap-realtime-spectrogram-computeshader-proessentials)
 - [WPF Quickstart](https://github.com/GigasoftInc/wpf-chart-quickstart-proessentials)
 - [All Examples — GigasoftInc on GitHub](https://github.com/GigasoftInc)
