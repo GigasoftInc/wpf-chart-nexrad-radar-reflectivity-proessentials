@@ -207,6 +207,7 @@ Restore is automatic on build.
 
 ## Related Examples
 
+- [React 3D weather radar](https://github.com/GigasoftInc/react-nexrad-3d-weather-radar-viewer-proessentials), live in the browser, with storms in 3D
 - [Heatmap Spectrogram — Static](https://github.com/GigasoftInc/wpf-heatmap-2d-contour-spectrogram-frequency-proessentials)
 - [Heatmap Spectrogram — Realtime](https://github.com/GigasoftInc/wpf-heatmap-realtime-spectrogram-computeshader-proessentials)
 - [WPF Quickstart](https://github.com/GigasoftInc/wpf-chart-quickstart-proessentials)
